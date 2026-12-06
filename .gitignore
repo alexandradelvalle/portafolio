@@ -28,7 +28,9 @@ dist-ssr
 # Zip para compartir el código
 export
 
-# Material de trabajo y grabaciones locales
+# Material de trabajo y pistas adicionales
 /fuente/
 /INSTALACION.md
-/public/audio/
+/public/audio/*
+!/public/audio/the-queens-garden.ogg
+!/public/audio/when-the-morning-comes.ogg

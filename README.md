@@ -1,5 +1,7 @@
 # Portafolio de Alexandra Del Valle
 
+[Visitar el portafolio publicado en Vercel](https://portafolio-alexandra-delvalle.vercel.app/)
+
 Portafolio de una desarrolladora junior full-stack. La navegación recrea el menú de un videojuego con estética *cozy* y pixel art. Desde la portada puedes elegir una faceta del personaje y explorar habilidades, proyectos, contacto y el perfil profesional. [Diseño en Figma](https://www.figma.com/design/I7rxRdGFrLgGde6ei7RxBE/Portafolio?m=auto&t=aS6dpLiexCs3xxVD-1)
 
 El sitio usa React, TypeScript, Vite, Tailwind CSS y React Router.
@@ -49,8 +51,8 @@ El código del servicio está en `integraciones/contacto/Code.gs`. Para instalar
 | `src/data/perfil.ts` | Textos del perfil, habilidades, proyectos y enlaces. |
 | `src/assets/` | Imágenes y captura de GiftCraft. |
 | `src/juego/` | Preferencias del personaje y efectos de sonido generados en el navegador. |
-| `public/` | Favicon y hoja de vida descargable. |
+| `public/` | Favicon, hoja de vida descargable y pistas de música para «Ajustes». |
 | `integraciones/contacto/` | Código del buzón en Google Apps Script. |
 | `vercel.json` | Enrutamiento para abrir y recargar enlaces directos al desplegar en Vercel. |
 
-Las pistas locales de música son opcionales. Vite las detecta al iniciar o compilar si están presentes en `public/audio/`. Esa carpeta se mantiene fuera del repositorio.
+Las dos pistas de fondo de Pair Piano se sirven desde `public/audio/`. Puedes cambiar de pista, pausar la música y ajustar el volumen en «Ajustes».
