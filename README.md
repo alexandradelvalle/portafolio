@@ -2,6 +2,8 @@
 
 [Visitar el portafolio publicado en Vercel](https://portafolio-alexandra-delvalle.vercel.app/)
 
+Vercel despliega el sitio de producción desde la rama `main` de este repositorio.
+
 Portafolio de una desarrolladora junior full-stack. La navegación recrea el menú de un videojuego con estética *cozy* y pixel art. Desde la portada puedes elegir una faceta del personaje y explorar habilidades, proyectos, contacto y el perfil profesional. [Diseño en Figma](https://www.figma.com/design/I7rxRdGFrLgGde6ei7RxBE/Portafolio?m=auto&t=aS6dpLiexCs3xxVD-1)
 
 El sitio usa React, TypeScript, Vite, Tailwind CSS y React Router.
