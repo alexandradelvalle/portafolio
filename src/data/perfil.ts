@@ -4,6 +4,7 @@ import creativa from '../assets/avatares/creativa.webp'
 import desarrolladora from '../assets/avatares/desarrolladora.webp'
 import giftcraft from '../assets/giftcraft.jpg'
 import java from '../assets/logos/java.png'
+import planificador from '../assets/mi-planificador-de-tareas.jpg'
 
 // Un enlace en null se muestra deshabilitado con el aviso «Enlace pendiente».
 export const perfil = {
@@ -109,5 +110,13 @@ export const proyectos: Proyecto[] = [
     codigo: 'https://github.com/Maurux01/GiftCraft-frontend',
     demo: 'https://giftcraft-drab.vercel.app/index.html',
     imagen: giftcraft,
+  },
+  {
+    nombre: 'Mi Planificador de Tareas',
+    descripcion: 'Aplicación web para organizar tareas con un calendario mensual, categorías y prioridades. Permite filtrar por estado y guarda las tareas en el navegador',
+    tecnologias: ['JavaScript', 'HTML', 'CSS', 'Bootstrap'],
+    codigo: 'https://github.com/alexandradelvalle/mi-planificador-de-tareas',
+    demo: 'https://mi-planificador-de-tareas.vercel.app/',
+    imagen: planificador,
   },
 ]

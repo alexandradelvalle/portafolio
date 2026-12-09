@@ -32,7 +32,7 @@ Abre la dirección que muestra Vite, normalmente `http://localhost:5173`.
 | `/` | Portada con «Cargar mundo» y acceso a Ajustes y Conexión. |
 | `/inicio` | Selector de personaje y menú de exploración. |
 | `/skills` | Vitrina interactiva de habilidades técnicas. |
-| `/proyectos` | Diario de proyectos con la ficha, captura, demo y código de GiftCraft. |
+| `/proyectos` | Diario de proyectos con capturas, demos y enlaces al código. |
 | `/contacto` | Buzón y enlaces de contacto. |
 | `/perfil` | Perfil profesional con habilidades, proyectos y descarga de la hoja de vida. |
 | `/ajustes` y `/conexion` | Paneles de sonido y redes profesionales. |
@@ -51,7 +51,7 @@ El código del servicio está en `integraciones/contacto/Code.gs`. Para instalar
 |---|---|
 | `src/pages/` y `src/components/` | Vistas y componentes de la interfaz. |
 | `src/data/perfil.ts` | Textos del perfil, habilidades, proyectos y enlaces. |
-| `src/assets/` | Imágenes y captura de GiftCraft. |
+| `src/assets/` | Imágenes y capturas de los proyectos. |
 | `src/juego/` | Preferencias del personaje y efectos de sonido generados en el navegador. |
 | `public/` | Favicon, hoja de vida descargable y pistas de música para «Ajustes». |
 | `integraciones/contacto/` | Código del buzón en Google Apps Script. |
